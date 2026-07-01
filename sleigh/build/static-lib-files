@@ -1,0 +1,5 @@
+/usr/lib/x86_64-linux-gnu/libz.a
+./build/libsla.a
+./build/support/libslaSupport.a
+./build/libdecomp.a
+./build/extra-tools/sleigh-lift/libsleigh-lift.a  

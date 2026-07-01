@@ -1,0 +1,8 @@
+bindings/*
+cmd/cel
+cel
+*.log
+*.mem
+*.cpu
+*.history
+*.gv
